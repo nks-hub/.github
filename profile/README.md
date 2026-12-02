@@ -21,7 +21,7 @@ We build Nextcloud clients, desktop tools and PHP extensions for the Nette Frame
 
 ## Project directory
 
-[Nextcloud apps](#nextcloud-apps) · [Editors and everyday tools](#editors-and-everyday-tools) · [Local web development](#local-web-development) · [Nette extensions](#nette-extensions) · [Rybbit analytics](#rybbit-analytics) · [Service integrations](#service-integrations) · [Systems and hardware](#systems-and-hardware) · [Organization](#organization)
+[Nextcloud apps](#user-content-nextcloud-apps) · [Editors and everyday tools](#user-content-editors-and-everyday-tools) · [Local web development](#user-content-local-web-development) · [Nette extensions](#user-content-nette-extensions) · [Rybbit analytics](#user-content-rybbit-analytics) · [Service integrations](#user-content-service-integrations) · [Systems and hardware](#user-content-systems-and-hardware) · [Organization](#user-content-organization)
 
 ### Nextcloud apps
 
