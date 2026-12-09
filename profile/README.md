@@ -285,7 +285,7 @@ We build apps for Nextcloud, tools for desktop users and PHP extensions for Nett
 
 ## Support
 
-For bugs and feature requests, open an issue in the project repository.
+For bugs and feature requests, open an issue in the project repository. If one of our projects is useful to you, a star on its repository helps other people find it.
 
 [✉️ Email the team](mailto:dev@nks-hub.cz) · [🌐 Visit nks-hub.cz](https://nks-hub.cz/en/)
 
