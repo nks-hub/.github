@@ -19,7 +19,7 @@
 
 ## Latest releases
 
-<a href="https://github.com/nks-hub/nks-nextcloud-talk/releases/tag/v1.3.6%2B138">OwnTalk v1.3.6+138</a> · <a href="https://github.com/nks-hub/textida/releases/tag/v0.1.16">Textida v0.1.16</a> · <a href="https://github.com/nks-hub/nks-macpad/releases/tag/v0.2.2">nks-macpad v0.2.2</a> · <a href="https://github.com/nks-hub/zabbix-mcp/releases/tag/v0.4.4">zabbix-mcp v0.4.4</a> · <a href="https://github.com/nks-hub/rybbit-mcp/releases/tag/v0.9.2">rybbit-mcp v0.9.2</a>
+<a href="https://github.com/nks-hub/nks-nextcloud-talk/releases/tag/v1.4.4%2B148">OwnTalk v1.4.4+148</a> · <a href="https://github.com/nks-hub/textida/releases/tag/v0.1.21">Textida v0.1.21</a> · <a href="https://github.com/nks-hub/nks-macpad/releases/tag/v0.2.2">nks-macpad v0.2.2</a> · <a href="https://github.com/nks-hub/zabbix-mcp/releases/tag/v0.4.4">zabbix-mcp v0.4.4</a> · <a href="https://github.com/nks-hub/rybbit-mcp/releases/tag/v0.9.2">rybbit-mcp v0.9.2</a>
 
 ## Project directory
 
