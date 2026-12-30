@@ -19,7 +19,7 @@
 
 ## Latest releases
 
-<a href="https://github.com/nks-hub/nks-nextcloud-talk/releases/tag/v1.4.4%2B148">OwnTalk v1.4.4+148</a> · <a href="https://github.com/nks-hub/textida/releases/tag/v0.1.21">Textida v0.1.21</a> · <a href="https://github.com/nks-hub/nks-macpad/releases/tag/v0.2.2">nks-macpad v0.2.2</a> · <a href="https://github.com/nks-hub/zabbix-mcp/releases/tag/v0.4.4">zabbix-mcp v0.4.4</a> · <a href="https://github.com/nks-hub/rybbit-mcp/releases/tag/v0.9.2">rybbit-mcp v0.9.2</a>
+<a href="https://github.com/nks-hub/nks-nextcloud-talk/releases/latest">OwnTalk <img src="https://img.shields.io/github/v/release/nks-hub/nks-nextcloud-talk?sort=date&amp;display_name=tag&amp;label=&amp;color=285878" alt="latest release" align="absmiddle"></a> · <a href="https://github.com/nks-hub/textida/releases/latest">Textida <img src="https://img.shields.io/github/v/release/nks-hub/textida?sort=date&amp;display_name=tag&amp;label=&amp;color=285878" alt="latest release" align="absmiddle"></a> · <a href="https://github.com/nks-hub/nks-macpad/releases/latest">nks-macpad <img src="https://img.shields.io/github/v/release/nks-hub/nks-macpad?sort=date&amp;display_name=tag&amp;label=&amp;color=285878" alt="latest release" align="absmiddle"></a> · <a href="https://github.com/nks-hub/zabbix-mcp/releases/latest">zabbix-mcp <img src="https://img.shields.io/github/v/release/nks-hub/zabbix-mcp?sort=date&amp;display_name=tag&amp;label=&amp;color=285878" alt="latest release" align="absmiddle"></a> · <a href="https://github.com/nks-hub/rybbit-mcp/releases/latest">rybbit-mcp <img src="https://img.shields.io/github/v/release/nks-hub/rybbit-mcp?sort=date&amp;display_name=tag&amp;label=&amp;color=285878" alt="latest release" align="absmiddle"></a>
 
 ## Project directory
 
